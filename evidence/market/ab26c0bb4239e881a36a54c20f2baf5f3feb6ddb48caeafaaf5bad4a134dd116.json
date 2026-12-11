@@ -1,0 +1,31 @@
+{
+  "schema": "listgate-evidence/1",
+  "kind": "market",
+  "hash": "ab26c0bb4239e881a36a54c20f2baf5f3feb6ddb48caeafaaf5bad4a134dd116",
+  "canonical": "{\"arbCloseSec\":{\"at\":\"2026-12-04T00:00:00.000Z\",\"exactness\":\"assumed\",\"note\":\"Arbitrage closes the gap within one slot (0.4 s). Not measured.\",\"source\":\"assumed\",\"value\":\"0.4\"},\"bundleTipUsd\":{\"at\":\"2026-12-04T00:00:00.000Z\",\"exactness\":\"assumed\",\"note\":\"lower bound\",\"source\":\"assumed\",\"value\":\"0\"},\"pool\":{\"address\":\"F2FpA5F3RGmMZAiGfaxx4vzc3PrU3eN996v1Veuk9GzU\",\"baseMint\":\"7jr5XXdQkLQTNUEF7P3HQt43Bo3xxjYNZVDw8irQpump\",\"baseReserve\":{\"at\":\"2026-12-11T02:08:15.322Z\",\"exactness\":\"exact\",\"slot\":480028867,\"source\":\"rpc\",\"value\":\"1307605.23883\"},\"dex\":\"pumpswap\",\"fee\":{\"at\":\"2026-12-11T02:08:15.322Z\",\"exactness\":\"unverified\",\"note\":\"branch tier-sol; Token-2022 mint: transfer fees not modelled\",\"slot\":480028867,\"source\":\"rpc\",\"value\":{\"lpBps\":20,\"otherBps\":10,\"side\":\"quote\"}},\"quoteMint\":\"So11111111111111111111111111111111111111112\",\"quoteReserve\":{\"at\":\"2026-12-11T02:08:15.322Z\",\"exactness\":\"exact\",\"slot\":480028867,\"source\":\"rpc\",\"value\":\"13474.635445725\"},\"quoteUsd\":{\"at\":\"2026-12-11T02:08:14.917Z\",\"exactness\":\"approx\",\"note\":\"/onchain/simple/networks/solana/token_price/So11111111111111111111111111111111111111112\",\"source\":\"coingecko\",\"value\":\"58.3711784511785\"},\"slot\":480028867},\"profile\":{\"atomicReadable\":{\"at\":\"2026-12-07T00:00:00.000Z\",\"exactness\":\"exact\",\"source\":\"manual\",\"value\":false},\"holdSec\":{\"at\":\"2026-12-07T00:00:00.000Z\",\"exactness\":\"exact\",\"source\":\"computed\",\"value\":\"225\"},\"kind\":\"RESOLVER_MEDIAN\",\"sampleSpacingSec\":{\"at\":\"2026-12-07T00:00:00.000Z\",\"exactness\":\"exact\",\"source\":\"manual\",\"value\":\"15\"},\"samplesNeeded\":{\"at\":\"2026-12-07T00:00:00.000Z\",\"exactness\":\"exact\",\"source\":\"computed\",\"value\":16},\"samplesTotal\":{\"at\":\"2026-12-07T00:00:00.000Z\",\"exactness\":\"exact\",\"source\":\"manual\",\"value\":30}},\"safetyFactor\":{\"at\":\"2026-12-04T00:00:00.000Z\",\"exactness\":\"exact\",\"note\":\"Policy choice (D3), not a prediction.\",\"source\":\"manual\",\"value\":\"3\"},\"stake\":{\"kind\":\"pm\",\"vaultUsd\":{\"at\":\"2026-12-11T02:08:15.250Z\",\"exactness\":\"exact\",\"source\":\"manual\",\"value\":\"1\"}},\"targetsBps\":[501]}",
+  "summary": {
+    "id": 224687138241344,
+    "pda": "HDgGD3zyo7S7XrFoqVPLA3Cfd64SSrLDhuFrPPSWA6Su",
+    "pool": "F2FpA5F3RGmMZAiGfaxx4vzc3PrU3eN996v1Veuk9GzU",
+    "strike": "0.6316",
+    "sym": "AU79",
+    "end": 1796955255,
+    "depositTusd": 250,
+    "costUsd": "8452.15",
+    "safeUsd": "2817.38",
+    "targetBps": 500,
+    "basis": "active",
+    "trades15m": 1580,
+    "createSig": "4PkuT7kEWqpz5FFArbvUWiEcsiPFgFi4RkSzuaC3BjCjtWbaURxwnBA31xedps1xnbifuBXi4Gu5qsdvC4wSVjhS"
+  },
+  "memo": "tenmon:market:v2 id=224687138241344 pda=HDgGD3zyo7S7XrFoqVPLA3Cfd64SSrLDhuFrPPSWA6Su pool=F2FpA5F3RGmMZAiGfaxx4vzc3PrU3eN996v1Veuk9GzU strike=0.6316 sym=AU79 end=1796955255 dep=250 cost=8452.15 safe=2817.38 target_bps=500 hash=ab26c0bb4239e881a36a54c20f2baf5f3feb6ddb48caeafaaf5bad4a134dd116 basis=active trades15m=1580",
+  "signature": "pdKPHHRQED5V1RoQEV12ci25pCGPeDAkfRotXpfvZbc3MBnqRnW4Qzfhn1FKy1m8g4xRtFngCmWRib3V8w726FT",
+  "network": "devnet",
+  "createdAt": "2026-12-11T02:08:19.452Z",
+  "codeCommit": "1ed7029fa7c911c854a43294dd9738509befcfdc",
+  "sources": {
+    "mainnetSlot": 480028867,
+    "trades15m": "coingecko /onchain/networks/solana/pools/{address}",
+    "market": "pm-AMM createMarket on devnet"
+  }
+}
